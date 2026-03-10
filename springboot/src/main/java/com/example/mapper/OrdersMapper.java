@@ -1,0 +1,18 @@
+package com.example.mapper;
+
+import com.example.entity.Orders;
+
+import java.util.List;
+
+public interface OrdersMapper {
+
+    int insert(Orders orders);
+
+    int deleteById(Integer id);
+
+    int updateById(Orders orders);
+
+    Orders selectById(Integer id);
+
+    List<Orders> selectAll(Orders orders);
+}
